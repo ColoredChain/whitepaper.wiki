@@ -37,7 +37,7 @@ Adam Miller, Andrew Hamlin, Samiran Ferrin
 ### References	
 
 ### Introduction
-1.	What is Coloredchain
+### What is Coloredchain
 ColoreChain is a fully new blockchain applications framework including many creative features and functions with powered proof of stake consensus algorithm.
 With coloredchain, developers and users can create decentralized applications on their own sidechains easily through 3 level dapps deployment framework,such as colored tokens platform,custom smart contracts,name system, voting, decentralized storage,and many other dapps.
 No ming,no inflation,lightweight,and it’s well suitable to run nodes on most devices with trim feature,including VPS,PC,even smartphone and raspberry pi.
