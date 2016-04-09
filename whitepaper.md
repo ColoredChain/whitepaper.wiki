@@ -9,9 +9,9 @@ Adam Miller, Andrew Hamlin, Samiran Ferrin
 
 **Table of content**
 ### [Introduction](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#introduction1)	
-* [What is Coloredchain](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#introduction1)	
-* What are the core creative innovations	
-* Vision	
+* [What is Coloredchain](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#what-is-coloredchain)	
+* [What are the core creative innovations](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#What are the core creative innovations)	
+* [Vision](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)		
 
 ### Consensus Algorithm and Tech Specification	
 * Powered Proof of Stake
