@@ -16,19 +16,20 @@ Adam Miller, Andrew Hamlin, Samiran Ferrin
 * Powered Proof of Stake
  - Virtual Proof of Power	
  - Power Transfer	
-- Anti-Nothing at Stake	
+ - Anti-Nothing at Stake	
 * Total Supply Amount	
 * Mint	
 * Block Time	
 * Fee	
+
 ### Core Features	
 * Powered Proof of Stake	
 * Sidechains	
 * Decentralized Applications Framework	
-- Colored Virtual Machine(CVM)	
-- DApps Development Toolkit	
-- DApps Install Plugin Kit	
-- DApps Case:Colored Token Platform	
+ - Colored Virtual Machine(CVM)	
+ - DApps Development Toolkit	
+ - DApps Install Plugin Kit	
+ - DApps Case:Colored Token Platform	
 * Trim	
 * Other planned features	
 ### References	
