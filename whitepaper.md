@@ -8,15 +8,15 @@ Nov, 2015
 Adam Miller, Andrew Hamlin, Samiran Ferrin
 
 **Table of content**
-### [Introduction](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#introduction)Introduction	
-1.	What is Coloredchain	
-2.	What are the core creative innovations	
-3.	Vision	
-ii. Consensus Algorithm and Tech Specification	
-1.	Powered Proof of Stake	
-1)	Virtual Proof of Power	
-2)	Power Transfer	
-3)	Anti-Nothing at Stake	
+### [Introduction](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#introduction)	
+* What is Coloredchain	
+* What are the core creative innovations	
+*Vision	
+### Consensus Algorithm and Tech Specification	
+* Powered Proof of Stake	
+* * Virtual Proof of Power	
+* * Power Transfer	
+* * Anti-Nothing at Stake	
 2.	Total Supply Amount	
 3.	Mint	
 4.	Block Time	
@@ -138,6 +138,5 @@ https://docs.google.com/document/d/13_FSQ1Koq8uLvqTaSvZdb6OT2SpUZZq53vFiiDQj4qM/
 [10].	How to Vote Privately Using Bitcoin  http://eprint.iacr.org/2015/1007.pdf
 [11].	Two-Factor Authentication for the Bitcoin Protocol http://link.springer.com/chapter/10.1007/978-3-319-24858-5_10
 [12].	Open Asset Protocol  https://github.com/OpenAssets/open-assets-protocol
-
 
 
