@@ -8,40 +8,41 @@ Nov, 2015
 Adam Miller, Andrew Hamlin, Samiran Ferrin
 
 **Table of content**
-### [Introduction](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#introduction1)	
+### [Introduction](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#introduction-1)	
 * [What is Coloredchain](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#what-is-coloredchain)	
 * [What are the core creative innovations](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#What are the core creative innovations)	
-* [Vision](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)		
+* [Vision](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)
+		
 
-### Consensus Algorithm and Tech Specification	
-* Powered Proof of Stake
- - Virtual Proof of Power	
- - Power Transfer	
- - Anti-Nothing at Stake	
-* Total Supply Amount	
-* Mint	
-* Block Time	
-* Fee	
+### [Consensus Algorithm and Tech Specification](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Consensus-Algorithm-and-Tech-Specification)	
+* Powered Proof of Stake[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)
+ - Virtual Proof of Power[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
+ - Power Transfer[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
+ - Anti-Nothing at Stake[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
+* Total Supply Amount[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
+* Mint[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
+* Block Time[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
+* Fee[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
 
-### Core Features	
-* Powered Proof of Stake	
-* Sidechains	
-* Decentralized Applications Framework	
- - Colored Virtual Machine(CVM)	
- - DApps Development Toolkit	
- - DApps Install Plugin Kit	
- - DApps Case:Colored Token Platform	
-* Trim	
-* Other planned features	
+### Core Features[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
+* Powered Proof of Stake[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
+* Sidechains[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
+* Decentralized Applications Framework[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
+ - Colored Virtual Machine(CVM)[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
+ - DApps Development Toolkit[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
+ - DApps Install Plugin Kit[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
+ - DApps Case:Colored Token Platform[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
+* Trim[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
+* Other planned features[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
 
-### References	
+### References[](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#Vision)	
 
 ### Introduction
 ### What is Coloredchain
 ColoreChain is a fully new blockchain applications framework including many creative features and functions with powered proof of stake consensus algorithm.
 With coloredchain, developers and users can create decentralized applications on their own sidechains easily through 3 level dapps deployment framework,such as colored tokens platform,custom smart contracts,name system, voting, decentralized storage,and many other dapps.
 No ming,no inflation,lightweight,and it’s well suitable to run nodes on most devices with trim feature,including VPS,PC,even smartphone and raspberry pi.
-2.	What are the core creative innovations
+### What are the core creative innovations
 Powered Proof of Stake  Coloredchain uses virtual powered proof of stake mining to secure the p2p network,no special mining equipment required,no mining cost,no inflation,environment friendly;
 Masterchain and Sidechains  The masterchain and sidechains architecture provides more flexible,scalable,clear framework to develop and deploy applications easily.
 Decentralized Application Framework  Coloredchain will build in 3 level framework for developing,deploying and using decentralized applications.
@@ -49,7 +50,7 @@ Decentralized Application Framework  Coloredchain will build in 3 level framewor
 - Colored Vitual Machine(CVM) to provide a runtime environment for DApps.
 - Plugin kit for installing DApps.
 Trim  The Masterchain and Sidechains architecture allows to trim transactions of sidechains,and dramatically decreases the size of blockchain database, solves the float problem,makes it possible to run nodes on most mobile devices,like smartphone,raspberry pi and internet of thing(IOT) hardware.
-3.	Vision
+### Vision
 Coloredchain aims to be a public blockchain applications platform with many creative features and scalability.
 And with more decentralized applications built on coloredchain ,such as colored token platform ,the first dapp built in coloredchain,which expects to be used by financial area for issuing and trading digital assets, shares, forex,precious metals,oils,and so on.
 And with decentralized application framework,many other dapps can be easily created and deployed,like smart contracts,name system,voting system, decentralized storage system,message,lottery,and so on, all of these will make blockchain ecosystem more colorful!
