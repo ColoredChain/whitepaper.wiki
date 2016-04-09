@@ -14,8 +14,8 @@ Adam Miller, Andrew Hamlin, Samiran Ferrin
 * Vision	
 ### Consensus Algorithm and Tech Specification	
 * Powered Proof of Stake
-- Virtual Proof of Power	
-- Power Transfer	
+ - Virtual Proof of Power	
+ - Power Transfer	
 - Anti-Nothing at Stake	
 * Total Supply Amount	
 * Mint	
