@@ -1,4 +1,4 @@
-# ColoredChain-A Colorful Blockchain Applications Framework.
+## ColoredChain-A Colorful Blockchain Applications Framework.
 
 
 Version 0.3.0
@@ -8,7 +8,7 @@ Nov, 2015
 Adam Miller, Andrew Hamlin, Samiran Ferrin
 
 **Table of content**
-i. Introduction	
+### [Introduction](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#introduction)Introduction	
 1.	What is Coloredchain	
 2.	What are the core creative innovations	
 3.	Vision	
