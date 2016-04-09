@@ -138,4 +138,3 @@ https://docs.google.com/document/d/13_FSQ1Koq8uLvqTaSvZdb6OT2SpUZZq53vFiiDQj4qM/
 [10].	How to Vote Privately Using Bitcoin  http://eprint.iacr.org/2015/1007.pdf
 [11].	Two-Factor Authentication for the Bitcoin Protocol http://link.springer.com/chapter/10.1007/978-3-319-24858-5_10
 [12].	Open Asset Protocol  https://github.com/OpenAssets/open-assets-protocol
-
