@@ -1,4 +1,5 @@
-Welcome to the ColoredChain Whitepaper !
+# ColoredChain-A Colorful Blockchain Applications Framework.
+
 
 Version 0.3.0
 Nov, 2015
@@ -32,7 +33,7 @@ iii. Core Features
 5.	Other planned features	
 iv. References	
 
-i.	Introduction
+### Introduction
 1.	What is Coloredchain
 ColoreChain is a fully new blockchain applications framework including many creative features and functions with powered proof of stake consensus algorithm.
 With coloredchain, developers and users can create decentralized applications on their own sidechains easily through 3 level dapps deployment framework,such as colored tokens platform,custom smart contracts,name system, voting, decentralized storage,and many other dapps.
