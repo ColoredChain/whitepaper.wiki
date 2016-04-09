@@ -11,27 +11,27 @@ Adam Miller, Andrew Hamlin, Samiran Ferrin
 ### [Introduction](https://github.com/ColoredChain/whitepaper/wiki/whitepaper#introduction)	
 * What is Coloredchain	
 * What are the core creative innovations	
-*Vision	
+* Vision	
 ### Consensus Algorithm and Tech Specification	
+* Powered Proof of Stake
+- Virtual Proof of Power	
+- Power Transfer	
+- Anti-Nothing at Stake	
+* Total Supply Amount	
+* Mint	
+* Block Time	
+* Fee	
+### Core Features	
 * Powered Proof of Stake	
-* * Virtual Proof of Power	
-* * Power Transfer	
-* * Anti-Nothing at Stake	
-2.	Total Supply Amount	
-3.	Mint	
-4.	Block Time	
-5.	Fee	
-iii. Core Features	
-1.	Powered Proof of Stake	
-2.	Sidechains	
-3.	Decentralized Applications Framework	
-1)	Colored Virtual Machine(CVM)	
-2)	DApps Development Toolkit	
-3)	DApps Install Plugin Kit	
-4)	DApps Case:Colored Token Platform	
-4.	Trim	
-5.	Other planned features	
-iv. References	
+* Sidechains	
+* Decentralized Applications Framework	
+- Colored Virtual Machine(CVM)	
+- DApps Development Toolkit	
+- DApps Install Plugin Kit	
+- DApps Case:Colored Token Platform	
+* Trim	
+* Other planned features	
+### References	
 
 ### Introduction
 1.	What is Coloredchain
@@ -138,5 +138,4 @@ https://docs.google.com/document/d/13_FSQ1Koq8uLvqTaSvZdb6OT2SpUZZq53vFiiDQj4qM/
 [10].	How to Vote Privately Using Bitcoin  http://eprint.iacr.org/2015/1007.pdf
 [11].	Two-Factor Authentication for the Bitcoin Protocol http://link.springer.com/chapter/10.1007/978-3-319-24858-5_10
 [12].	Open Asset Protocol  https://github.com/OpenAssets/open-assets-protocol
-
 
