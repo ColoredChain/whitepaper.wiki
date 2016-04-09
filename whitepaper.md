@@ -12,6 +12,7 @@ Adam Miller, Andrew Hamlin, Samiran Ferrin
 * What is Coloredchain	
 * What are the core creative innovations	
 * Vision	
+
 ### Consensus Algorithm and Tech Specification	
 * Powered Proof of Stake
  - Virtual Proof of Power	
@@ -32,6 +33,7 @@ Adam Miller, Andrew Hamlin, Samiran Ferrin
  - DApps Case:Colored Token Platform	
 * Trim	
 * Other planned features	
+
 ### References	
 
 ### Introduction
